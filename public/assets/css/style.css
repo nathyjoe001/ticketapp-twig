@@ -1,0 +1,47 @@
+
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f9fafb;
+}
+
+.hero {
+  text-align: center;
+  padding: 5rem 2rem;
+  position: relative;
+  background: linear-gradient(to bottom right, #f3f0ff, #e8e6f0);
+  border-radius: 1rem;
+  margin: 2rem auto;
+  max-width: 900px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  color: #56351e;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  color: #9f838c;
+  margin-bottom: 2rem;
+}
+
+.hero a {
+  padding: 0.8rem 1.5rem;
+  border-radius: 0.5rem;
+  text-decoration: none;
+  margin: 0 0.5rem;
+  display: inline-block;
+}
+
+.hero a[href="/auth/login"] {
+  background-color: #531cb3;
+  color: white;
+}
+
+.hero a[href="/auth/signup"] {
+  border: 2px solid #531cb3;
+  color: #531cb3;
+}

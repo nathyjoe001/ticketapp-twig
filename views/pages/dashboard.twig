@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - TicketApp</title>
+  <link href="/css/output.css" rel="stylesheet">
+</head>
+<body class="flex flex-col min-h-screen bg-[#E3E4DB]">
+
+  {% include "partials/navbar.twig" %}
+
+  <main class="flex-1 max-w-[1440px] mx-auto p-6 mt-6">
+    <h1 class="text-3xl font-bold mb-4">Welcome, {{ user.email }}</h1>
+    <p class="mb-8">Here you can manage tickets, view stats, and track progress.</p>
+
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition">
+        <h3 class="font-bold text-lg mb-2 text-[#531CB3]">Create Ticket</h3>
+        <p>Log new tickets and track them effortlessly.</p>
+      </div>
+      <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition">
+        <h3 class="font-bold text-lg mb-2 text-[#58B09C]">Manage Tickets</h3>
+        <p>Update, resolve, and organize tickets efficiently.</p>
+      </div>
+      <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition">
+        <h3 class="font-bold text-lg mb-2 text-[#9F838C]">Analyze Stats</h3>
+        <p>Visualize open, closed, and total ticket metrics at a glance.</p>
+      </div>
+    </div>
+  </main>
+
+  {% include "partials/footer.twig" %}
+</body>
+</html>

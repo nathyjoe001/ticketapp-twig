@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>TicketApp</title>
+ 
+  <link href="/css/output.css" rel="stylesheet">
+
+
+</head>
+<body class="flex flex-col min-h-screen bg-neutral pt-20">
+
+  {% include "partials/navbar.twig" %}
+
+  <main class="flex-1 max-w-[1440px] mx-auto px-6 pt-8 relative overflow-hidden">
+
+    <!-- Hero Section -->
+    <section class="relative flex flex-col md:flex-row items-center justify-between 
+      bg-gradient-to-br from-neutral via-white to-neutral
+      rounded-b-[80px] p-8 shadow-lg overflow-hidden">
+
+      <!-- Decorative Circles -->
+      <div class="absolute -top-16 -left-12 w-52 h-52 bg-accent2/25 rounded-full blur-2xl pointer-events-none"></div>
+      <div class="absolute -top-10 right-12 w-32 h-32 bg-accent1/25 rounded-full blur-2xl pointer-events-none"></div>
+      <div class="absolute -bottom-16 -right-10 w-40 h-40 bg-secondary/25 rounded-full blur-3xl pointer-events-none"></div>
+
+      <!-- Hero Text -->
+      <div class="z-10 md:w-1/2 text-center md:text-left">
+        <h1 class="text-5xl md:text-6xl font-extrabold mb-4 text-primary leading-tight drop-shadow-sm">🎟️ TicketApp</h1>
+        <p class="mb-8 text-secondary text-lg md:text-xl font-medium max-w-md mx-auto md:mx-0">
+          Manage your tickets seamlessly — Create, Edit, and Resolve all in one place.
+        </p>
+
+        <div class="relative flex flex-col sm:flex-row justify-center md:justify-start space-y-3 sm:space-y-0 sm:space-x-4">
+          <a href="/auth/login" class="bg-accent1 text-white px-6 py-3 rounded-lg hover:bg-accent2 transition duration-300 shadow-md font-medium">Login</a>
+          <a href="/auth/signup" class="border border-accent1 text-accent1 bg-white px-6 py-3 rounded-lg hover:bg-accent1 hover:text-white transition duration-300 shadow-sm font-medium">Get Started</a>
+        </div>
+      </div>
+
+      <!-- Hero Card -->
+      <div class="z-10 md:w-1/2 mt-10 md:mt-0 flex justify-center relative">
+        <div class="absolute inset-0 flex justify-center items-center pointer-events-none">
+          <div class="w-52 h-52 bg-accent1/20 rounded-full blur-3xl animate-pulse"></div>
+        </div>
+        <div class="w-[250px] md:w-[320px] h-[200px] bg-gradient-to-br from-white to-secondary shadow-xl rounded-2xl flex items-center justify-center overflow-hidden border border-secondary/20 relative z-10">
+          <img src="/assets/hero.png" alt="Hero Card" class="object-contain w-full h-full p-4">
+        </div>
+      </div>
+
+    </section>
+
+    <!-- Feature Cards -->
+    <section class="mt-20 grid md:grid-cols-3 gap-8">
+      <div class="bg-white border border-primary/10 p-6 shadow-sm rounded-xl hover:shadow-md transition duration-300">
+        <h3 class="font-bold mb-2 text-lg text-accent1">Create Tickets</h3>
+        <p class="text-gray-600">Log new tickets and track them effortlessly in real-time.</p>
+      </div>
+      <div class="bg-white border border-primary/10 p-6 shadow-sm rounded-xl hover:shadow-md transition duration-300">
+        <h3 class="font-bold mb-2 text-lg text-accent2">Manage Tickets</h3>
+        <p class="text-gray-600">Update, resolve, and organize tickets efficiently.</p>
+      </div>
+      <div class="bg-white border border-primary/10 p-6 shadow-sm rounded-xl hover:shadow-md transition duration-300">
+        <h3 class="font-bold mb-2 text-lg text-secondary">Analyze Stats</h3>
+        <p class="text-gray-600">Visualize open, closed, and total ticket metrics at a glance.</p>
+      </div>
+    </section>
+
+  </main>
+
+  {% include "partials/footer.twig" %}
+</body>
+</html>
